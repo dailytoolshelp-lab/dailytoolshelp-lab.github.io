@@ -100,6 +100,23 @@
       text-decoration: none;
     }
     a.btn:hover { background: #162d4a; }
+    a.btn.sub {
+      background: #ffffff;
+      color: var(--accent);
+      border: 1px solid #c9d6e6;
+    }
+    a.btn.sub:hover { background: var(--accent-soft); }
+    .guide {
+      margin: 10px 0 4px;
+      padding: 10px 12px;
+      background: var(--accent-soft);
+      border: 1px solid #d8e3f0;
+      border-radius: 10px;
+      color: var(--ink);
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .guide b { color: var(--accent); }
     .contact {
       margin: 0;
       padding-top: 18px;
@@ -138,6 +155,9 @@
       ul.apps li { background: #111925; }
       a.btn { background: #2f5e94; color: #ffffff; }
       a.btn:hover { background: #3a6fa9; }
+      a.btn.sub { background: #111925; color: var(--accent); border-color: #33507a; }
+      a.btn.sub:hover { background: #1a293b; }
+      .guide { border-color: #26313f; }
     }
   </style>
 </head>
@@ -151,8 +171,10 @@
       <li>
         <strong>공수수첩</strong>
         <span>로그인 없이 바로 쓰는 현장 공수 달력, 세후·미수금 정산, 헤베·자재 계산기</span>
-        <a class="btn" href="./gongsu-note-1.0.19.apk">최신 버전 1.0.19 설치 파일(.apk)</a>
-        <a class="btn" href="./gongsu-privacy.html">개인정보처리방침 보기</a>
+        <p class="guide">현재 Google Play 비공개 테스트로 배포 중입니다(최신 <b>1.1.2</b>). 테스트 참여에 등록된 Google 계정으로 로그인한 뒤 <b>1단계</b>에서 비공개 테스트에 참여하고, <b>2단계</b>에서 설치·업데이트하세요.</p>
+        <a class="btn" href="https://play.google.com/apps/testing/kr.dailytoolshelp.gongsu" target="_blank" rel="noopener">1단계 · 비공개 테스트 참여하기</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=kr.dailytoolshelp.gongsu" target="_blank" rel="noopener">2단계 · Google Play에서 설치·업데이트</a>
+        <a class="btn sub" href="./gongsu-privacy.html">개인정보처리방침 보기</a>
       </li>
     </ul>
 
